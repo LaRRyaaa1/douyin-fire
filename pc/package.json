@@ -1,0 +1,19 @@
+{
+  "name": "douyin-fire-pc",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "抖音续火花：电脑端无人值守发送",
+  "scripts": {
+    "login": "node login.mjs",
+    "list": "node run.mjs --force --list",
+    "dry": "node run.mjs --force --dry",
+    "run": "node run.mjs",
+    "force": "node run.mjs --force --send",
+    "discover": "node discover.mjs",
+    "verify": "node verify.mjs"
+  },
+  "dependencies": {
+    "playwright-core": "^1.64.1"
+  }
+}

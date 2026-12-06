@@ -1,0 +1,23 @@
+﻿# 登录态：含 Cookie，绝不能提交
+pc/profile/
+
+# 依赖与缓存
+pc/node_modules/
+pc/.npm-cache/
+node_modules/
+.npm-cache/
+
+# 运行产物
+pc/debug/
+pc/logs/
+*.log
+pc/state.json
+pc/state.json.bak
+
+# 真实配置（含好友昵称）
+pc/config.json
+
+# 系统垃圾
+.DS_Store
+Thumbs.db
+desktop.ini

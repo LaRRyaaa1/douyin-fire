@@ -1,0 +1,12 @@
+{
+  "friends": [
+    "好友昵称A",
+    "好友昵称B"
+  ],
+  "message": "🔥",
+  "timeWindow": [7, 23],
+  "minDelayMs": 4000,
+  "maxDelayMs": 9000,
+  "dryRun": true,
+  "note": "friends 必须和抖音私信列表显示的昵称完全一致（含大小写、特殊字符），先用 npm run list 核对；dryRun=true 只演练不发。"
+}
